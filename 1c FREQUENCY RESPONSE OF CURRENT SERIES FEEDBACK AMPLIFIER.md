@@ -15,13 +15,11 @@
 
 
 # Tabulation
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/535538dc-b048-448b-8a0f-25654f63da29" />
 
 
 # Graph
-
-
-# Sample images 
-
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/f9448b2e-bcaf-4708-9311-668f37a235d2" />
 
 ### **Result**
 
