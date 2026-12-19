@@ -13,13 +13,11 @@
 <img width="617" height="393" alt="image" src="https://github.com/user-attachments/assets/77ad03ce-ee9e-4a7e-950b-eeaad0aaa300" />
 
 ## Tabulation
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/05728dbe-c7cb-4197-bc24-048aa25db345" />
 
 
 ## Graph
-
-
-## Sample images 
-
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/71fc2c7a-8e9a-4d33-b56a-fecaf9358872" />
 
 ## **Result**
 Thus, the **voltage series feedback amplifier** is designed and constructed.  
